@@ -1,0 +1,13 @@
+1:"$Sreact.fragment"
+2:I[82791,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0~s~2w6kp5luh.js"],"default"]
+3:I[73707,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0~s~2w6kp5luh.js"],"default"]
+4:I[15131,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0~s~2w6kp5luh.js"],"default"]
+5:I[50151,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0~s~2w6kp5luh.js"],"default"]
+6:I[23927,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0~s~2w6kp5luh.js"],"default"]
+7:I[19929,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0~s~2w6kp5luh.js"],"default"]
+8:I[7324,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0~s~2w6kp5luh.js"],"default"]
+9:I[58897,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0~s~2w6kp5luh.js"],"default"]
+a:I[97367,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+b:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-white dark:bg-black","children":[["$","$L2",null,{}],["$","main",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}]]}],["$","$L9",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0~s~2w6kp5luh.js","async":true}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"icn5YxgfVsShxnZW_vp5B"}
+c:null
